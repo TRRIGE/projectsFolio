@@ -20,6 +20,7 @@ export const timelineData: TimelineEntry[] = [
         showStarCount: false,
       },
     },
+    imageUrl: "/images/ccos.png",
     description: `Customs Compliance & Operations System built for brokers, importers, and suppliers with role-based workflows. Combines RAG-powered HS code classification over the Canadian tariff schedule, AI document extraction with exception routing, CAD adjustment workflows, and QuickBooks-synced billing.`,
     tech: [
       "Pinecone",
@@ -57,6 +58,7 @@ export const timelineData: TimelineEntry[] = [
         showStarCount: false,
       },
     },
+    imageUrl: "/images/adtrak.jpg",
     description: `AI-powered SaaS platform for managing distribution operations, job assignments, and zone-based workflows. Automates quoting, real-time geospatial asset & workforce tracking, route optimization, and recurring Stripe subscription billing.`,
     tech: [
       "OpenAI",
