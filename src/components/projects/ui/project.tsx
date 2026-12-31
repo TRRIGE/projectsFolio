@@ -20,6 +20,7 @@ export function Project({
   title,
 }: TimelineEntry) {
   const { data } = usePalette(imageUrl ?? "", 8, "hex");
+  const hasMedia = Boolean(imageUrl ?? videoUrl);
   return (
     <div id="projects">
       <p className="mb-8 font-extralight text-muted-foreground">
@@ -36,38 +37,44 @@ export function Project({
         ))}
       </div>
       <div className="flex-wrap gap-4 space-y-4 lg:flex lg:space-y-0">
-        <BackgroundGradient containerClassName="basis-[45%] grow">
-          {imageUrl && (
-            <Image
-              src={imageUrl}
-              alt={title}
-              width={500}
-              height={500}
-              className="h-full w-full rounded-3xl object-cover"
-            />
-          )}
-          {videoUrl && (
-            <video
-              className="h-full w-full rounded-3xl object-cover"
-              autoPlay
-              muted
-              loop
-              playsInline
-            >
-              <source src={videoUrl} type="video/mp4" />
-              Your browser does not support this video.
-            </video>
-          )}
-        </BackgroundGradient>
+        {hasMedia && (
+          <BackgroundGradient containerClassName="basis-[45%] grow">
+            {imageUrl && (
+              <Image
+                src={imageUrl}
+                alt={title}
+                width={500}
+                height={500}
+                className="h-full w-full rounded-3xl object-cover"
+              />
+            )}
+            {videoUrl && (
+              <video
+                className="h-full w-full rounded-3xl object-cover"
+                autoPlay
+                muted
+                loop
+                playsInline
+              >
+                <source src={videoUrl} type="video/mp4" />
+                Your browser does not support this video.
+              </video>
+            )}
+          </BackgroundGradient>
+        )}
         <WobbleCard
-          style={{ backgroundColor: data?.[6] ?? "#262626" }}
-          containerClassName="basis-[20%] grow hidden lg:block"
+          style={{ backgroundColor: data?.[6] ?? "#1e293b" }}
+          containerClassName={
+            hasMedia
+              ? "basis-[20%] grow hidden lg:block"
+              : "basis-[48%] grow hidden lg:block"
+          }
           className="flex flex-col justify-center"
         >
           <h2
             style={{
-              color: data?.[6] ?? "#262626",
-              filter: "brightness(0.8)",
+              color: data?.[6] ? data[6] : "#e2e8f0",
+              filter: data?.[6] ? "brightness(0.8)" : "none",
             }}
             className="text-balance text-left text-base font-bold tracking-[-0.015em] md:text-xl lg:text-3xl"
           >
@@ -78,14 +85,18 @@ export function Project({
           </p>
         </WobbleCard>
         <WobbleCard
-          style={{ backgroundColor: data?.[9] ?? "#235147" }}
-          containerClassName="col-span-2 hidden lg:block"
-          className="py-2 xl:py-5"
+          style={{ backgroundColor: data?.[9] ?? "#134e4a" }}
+          containerClassName={
+            hasMedia
+              ? "col-span-2 hidden lg:block"
+              : "basis-[48%] grow hidden lg:block"
+          }
+          className="flex flex-col justify-center py-2 xl:py-5"
         >
           <h2
             style={{
-              color: data?.[9] ?? "#235147",
-              filter: "brightness(0.8)",
+              color: data?.[9] ? data[9] : "#99f6e4",
+              filter: data?.[9] ? "brightness(0.8)" : "none",
             }}
             className="text-balance text-left text-base font-bold tracking-[-0.015em] md:text-xl lg:text-3xl"
           >

@@ -6,8 +6,8 @@ export const title = {
   entryPoint: "Hi, my name is",
   glowText: "Pratik Samarth",
   subTitle:
-    "A dedicated Software Development Engineer with a fervent passion and specialization in Fullstack Development and DevOps Engineering.",
-  highlight: ["DevOps", "Fullstack"],
+    "A Software Development Engineer with 2.5 years of experience building AI-native applications as a Forward Deployed Engineer, Full-Stack AI Developer, and Generative AI Engineer.",
+  highlight: ["AI-native", "Forward Deployed", "Full-Stack AI", "Generative AI"],
 };
 
 export const navBar = {
@@ -17,8 +17,8 @@ export const navBar = {
 
 export const profileCard = {
   title: "Pratik Samarth",
-  subTitle: "Software Development Engineer",
-  body: `Passionate about building scalable, user-friendly web applications. Always exploring new technologies and best practices to improve development processes.`,
+  subTitle: "Full-Stack AI & Gen AI Engineer",
+  body: `Building production RAG pipelines, AI agents, and MCP-powered workflows directly with clients—turning complex business requirements into scalable, AI-native software.`,
   socialUrls: [
     {
       url: "https://www.linkedin.com/in/pratik-samarth-ps",
@@ -30,8 +30,7 @@ export const profileCard = {
     },
   ],
   tooltip: {
-    imagePath:
-      "https://media-hosting.imagekit.io//61a99e1fe3894460/Profie phot 2.jpg?Expires=1832414062&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=Hw5A9DVWtSzIbQQcBC7qLO94TOyxq4bqNrDlouafZrZbmS4N257a6v9nwyYh~iGSRamPZDSop1~qBsqooxoTJhrVxE2TRENvX3fexwOg6ErGJaV3AZefdQpTgS168YM8rTHNjZIFUFwYDAXCpitRVNH~3JJaeBN~efONmsZrDGMLomgkbRaaRCyJFDyXfZoouopuYh5RXG8LFghH9qROQzJ8pALwEzK1DBSLkOh0Bp0Caz9n2eAncbSG4huAC62C8XJ3wVq06KbmMJ-i0eOJzwXyb-C0q5IcSKsKICCGMeZmA4XBEWn3p~q2TRxPN~OPI6ycfaXvpnWucscIegZ8wA__",
+    imagePath: "/images/profile.png",
     title: "Hey...",
     subTitle: "That's me!",
   },

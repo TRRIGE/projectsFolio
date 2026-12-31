@@ -8,8 +8,85 @@ export const sectionHeading = {
 
 export const timelineData: TimelineEntry[] = [
   {
+    title: "CCOS",
+    projectUrls: {
+      site: {
+        url: "https://ccos.milores.net/ccos/login",
+        icon: <RiExternalLinkLine size={20} />,
+      },
+      repo: {
+        owner: "SmartData Enterprises Ltd",
+        name: "CCOS",
+        showStarCount: false,
+      },
+    },
+    description: `Customs Compliance & Operations System built for brokers, importers, and suppliers with role-based workflows. Combines RAG-powered HS code classification over the Canadian tariff schedule, AI document extraction with exception routing, CAD adjustment workflows, and QuickBooks-synced billing.`,
+    tech: [
+      "Pinecone",
+      "LangChain",
+      "OpenAI",
+      "TypeScript",
+      "FastAPI",
+      "React.js",
+      "PostgreSQL",
+      "AWS",
+      "Docker",
+      "Playwright",
+    ],
+    cards: {
+      a: {
+        title: "RAG HS Classification & AI Doc Processing",
+        text: `Developed AI-assisted HS code classification using RAG over the Canadian tariff schedule with confidence scoring, plus automated PDF extraction that flags low-confidence fields and routes exceptions for human review.`,
+      },
+      b: {
+        title: "CAD Adjustments & Billing Automation",
+        text: `Built end-to-end CAD adjustment workflows covering B3-to-CAD conversion, single and mass adjustments, and submission tracking—paired with time-based billing, rate management, and QuickBooks synchronization.`,
+      },
+    },
+  },
+  {
+    title: "AdTrak",
+    projectUrls: {
+      site: {
+        url: "https://adtrak.com.au/",
+        icon: <RiExternalLinkLine size={20} />,
+      },
+      repo: {
+        owner: "SmartData Enterprises Ltd",
+        name: "AdTrak",
+        showStarCount: false,
+      },
+    },
+    description: `AI-powered SaaS platform for managing distribution operations, job assignments, and zone-based workflows. Automates quoting, real-time geospatial asset & workforce tracking, route optimization, and recurring Stripe subscription billing.`,
+    tech: [
+      "OpenAI",
+      "TypeScript",
+      "Node.js",
+      "React.js",
+      "TailwindCSS",
+      "MongoDB",
+      "AWS",
+      "Docker",
+      "Stripe",
+    ],
+    cards: {
+      a: {
+        title: "AI Quote Generation (70% Faster)",
+        text: `Built AI-assisted quote generation workflows that reduced quote preparation time by 70% while maintaining consistent pricing rules across zones, jobs, and customer tiers.`,
+      },
+      b: {
+        title: "Geospatial Tracking & Stripe Billing",
+        text: `Designed real-time geospatial tracking and route optimization workflows for workforce and asset monitoring, alongside automated Stripe billing and subscription management.`,
+      },
+    },
+  },
+  {
     title: "Sustena",
     projectUrls: {
+      site: {
+        url: "https://www.sap.com/products/data-cloud/partners/vaspp-gmbh-sustenasimplified-esg-reporting-automation.html",
+        icon: <RiExternalLinkLine size={20} />,
+      },
       repo: {
         owner: "Vaspp Technologies",
         name: "Sustena",
@@ -17,28 +94,26 @@ export const timelineData: TimelineEntry[] = [
       },
     },
     imageUrl: "/images/sustena.png",
-    description: `Sustena can be used for Sustainability Reporting and was initially planned for the european market. CSRD REPORTING AFTER ESRS. Corporate Sustainability Reporting Directive after European Sustainability Reporting Standards. I heard that we will be implementing Indian Datapoints also for BSRS reporting.`,
+    description: `AI-powered sustainability platform for managing ESG disclosures across global reporting frameworks including CDP, ESRS, BRSR, and VSME. Streamlines materiality assessments, framework mapping, validation, automated disclosure report generation, and framework-specific AI assistance.`,
     tech: [
+      "OpenAI",
       "TypeScript",
       "Next.js",
-      "TailwindCSS",
-      "shadcn/ui",
+      "Node.js",
       "Supabase",
-      "AWS",
-      "Docker",
-      "Supabase Postgres",
+      "PostgreSQL",
+      "TailwindCSS",
+      "Clerk",
+      "Stripe",
     ],
     cards: {
       a: {
-        title: "Comprehensive Reporting Tool",
-        text: `Built with TypeScript, Next.js and Supabase, this app offers a powerful, scalable platform for enhancing reporting process. Companies begin by conducting a double materiality assessment to identify key material topics and survey relevant stakeholders.`,
+        title: "AI-Driven ESG Assessments",
+        text: `Built assessment workflows evaluating sustainability data against CDP, ESRS, BRSR, and VSME requirements—improving accuracy through AI-assisted framework mapping and validation.`,
       },
       b: {
-        title: "Easy Integration with Your DB of Choice",
-        text: `Effortlessly integrate with your preferred database, including
-              Postgres, SQL and SQLite for local use. This app offers a
-              flexible and scalable backend setup, making it easy to adapt and
-              manage your data needs as you develop and expand your project.`,
+        title: "Intelligent Reporting & AI Chatbot",
+        text: `Automated sustainability disclosures with intelligent report generation and developed an AI-powered chatbot to answer framework-specific queries throughout the reporting lifecycle.`,
       },
     },
   },
